@@ -1,0 +1,20 @@
+PATITAS FELICES - SITIO WEB
+
+Archivos:
+- index.html: estructura y contenido.
+- styles.css: colores, diseño y adaptación a celulares.
+- script.js: menú y enlaces de contacto.
+
+PARA PERSONALIZAR:
+1. Abre script.js.
+2. En WHATSAPP_NUMBER escribe tu número con código de país, solo números. No uses el ejemplo ficticio.
+3. En FACEBOOK_PAGE_URL pega el enlace público de tu página de Facebook.
+4. Guarda los cambios.
+
+PARA PROBAR:
+Abre index.html en un navegador. Para que funcione correctamente, conserva los tres archivos en la misma carpeta.
+
+NOTAS:
+- Los precios son los precios iniciales que se acordaron para el proyecto.
+- Antes de publicar, revisa que los horarios, precios y zona sigan siendo correctos.
+- No publiques tu domicilio personal ni información privada.
